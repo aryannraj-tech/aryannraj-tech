@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Aryan Raj.
 
-<!--
-**aryannraj-tech/aryannraj-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Computer Science student specialising in Data Science at Bennett University.
 
-Here are some ideas to get you started:
+I'm currently strengthening my programming skills and exploring practical applications of data and technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+- Languages: Python, C++, SQL
+- Data Analysis: Pandas, NumPy
+- Database: MySQL
+- Web: HTML, CSS, JavaScript (basics)
+- Machine Learning Fundamentals
+
+### Currently Working On
+
+- Building practical data analytics projects
+- Improving data structures and problem-solving skills
+- Exploring machine learning and software development
+
+### Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/aryannraj)
